@@ -2,7 +2,7 @@
 
 All planet candidates that we have posted so far, in one table, so that others can check quickly whether a star or a signal is already here.
 
-**46 candidates** around 43 stars. Last update: 31 December 2026.
+**45 candidates** around 42 stars. Last update: 31 December 2026.
 
 **These are candidates, not confirmed planets.** Each has its own page on [SkyDex](https://github.com/dexes-org/skydex) with the light curves, the tests and the main doubts. If the table and a page differ, the page is right.
 
@@ -44,7 +44,6 @@ All planet candidates that we have posted so far, in one table, so that others c
 | [TIC 394350365](https://github.com/dexes-org/skydex/blob/main/findings/tic-394350365-14d.md) |  | 14.31873 | 1.74 | TESS | 2026-12-27 |
 | [HIP 28304](https://github.com/dexes-org/skydex/blob/main/findings/hip-28304-two-transits.md) | TIC 99475498 | 105.32 * | 3.85 | TESS | 2026-12-27 |
 | [HD 71251](https://github.com/dexes-org/skydex/blob/main/findings/hd-71251-83d.md) | TIC 169052813 | 83.182 | mass at least 0.58 Jupiter | CORALIE | 2026-12-27 |
-| [HD 157785](https://github.com/dexes-org/skydex/blob/main/findings/hd-157785-22d.md) | TIC 218133618 | 21.96095 | 2.54 | TESS | 2026-12-27 |
 | [WASP-166 (15.2 d)](https://github.com/dexes-org/skydex/blob/main/findings/wasp-166-15d.md) | TIC 408310006 | 15.1614 | 3.1 | TESS | 2026-12-26 |
 | [TYC 6531-1988-1](https://github.com/dexes-org/skydex/blob/main/findings/tyc-6531-1988-1-circumbinary.md) | TIC 63799920 | 668 | mass 9.2 Jupiter | Gaia | 2026-12-26 |
 | [TYC 3997-1056-1](https://github.com/dexes-org/skydex/blob/main/findings/tyc-3997-1056-1-circumbinary.md) | TIC 367763409 | 989 | mass 2.0 Jupiter | Gaia | 2026-12-26 |
