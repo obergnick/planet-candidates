@@ -2,7 +2,7 @@
 
 All planet candidates that we have posted so far, in one table, so that others can check quickly whether a star or a signal is already here.
 
-**47 candidates** around 44 stars. Last update: 31 December 2026.
+**48 candidates** around 45 stars. Last update: 31 December 2026.
 
 **These are candidates, not confirmed planets.** Each has its own page on [SkyDex](https://github.com/dexes-org/skydex) with the light curves, the tests and the main doubts. If the table and a page differ, the page is right.
 
@@ -20,6 +20,7 @@ All planet candidates that we have posted so far, in one table, so that others c
 | [TIC 187310205](https://github.com/dexes-org/skydex/blob/main/findings/tic-187310205-7h.md) | EPIC 212675239 | 0.2928272 | 0.54 | K2 | 2026-12-31 |
 | [KOI-7770.01](https://github.com/dexes-org/skydex/blob/main/findings/koi-7770-4d.md) | TIC 394172801, KIC 6198256 | 3.548301 | 1.25 | Kepler | 2026-12-31 |
 | [KOI-3226.01](https://github.com/dexes-org/skydex/blob/main/findings/koi-3226-4d.md) | TIC 138725680, KIC 5544450 | 4.293920 | 1.45 | Kepler | 2026-12-31 |
+| [HIP 862](https://github.com/dexes-org/skydex/blob/main/findings/hip-862-23d.md) | TIC 200659405 | 22.5821 | 2.39 | TESS | 2026-12-31 |
 | [TIC 61024636](https://github.com/dexes-org/skydex/blob/main/findings/tic-61024636-second-transit.md) |  | 36.257 * | 12.8 | TESS | 2026-12-30 |
 | [TIC 300547055](https://github.com/dexes-org/skydex/blob/main/findings/tic-300547055-25d.md) |  | 24.774768 | 2.4 | TESS | 2026-12-30 |
 | [TIC 21184647](https://github.com/dexes-org/skydex/blob/main/findings/tic-21184647-5h.md) |  | 0.1937565 | 1.32 | TESS | 2026-12-30 |
