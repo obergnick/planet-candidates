@@ -2,7 +2,7 @@
 
 All planet candidates that we have posted so far, in one table, so that others can check quickly whether a star or a signal is already here.
 
-**56 candidates** around 53 stars. Last update: 1 January 2027.
+**57 candidates** around 54 stars. Last update: 1 January 2027.
 
 **These are candidates, not confirmed planets.** Each has its own page on [SkyDex](https://github.com/dexes-org/skydex) with the light curves, the tests and the main doubts. If the table and a page differ, the page is right.
 
@@ -20,6 +20,7 @@ All planet candidates that we have posted so far, in one table, so that others c
 | [HD 221402](https://github.com/dexes-org/skydex/blob/main/findings/hd-221402-17d.md) | TIC 382463166 | 16.5157 | 2.49 | TESS | 2027-01-01 |
 | [HD 16167](https://github.com/dexes-org/skydex/blob/main/findings/hd-16167-12d.md) | TIC 91595821 | 12.42121 | 2.46 | TESS | 2027-01-01 |
 | [EPIC 246065013](https://github.com/dexes-org/skydex/blob/main/findings/epic-246065013-6d.md) | TIC 4496394 | 6.541 | 3.22 | K2 | 2027-01-01 |
+| [EPIC 246037733](https://github.com/dexes-org/skydex/blob/main/findings/epic-246037733-10d.md) | TIC 49591330 | 10.210 | 2.60 | K2 | 2027-01-01 |
 | [EPIC 201231402](https://github.com/dexes-org/skydex/blob/main/findings/epic-201231402-6d.md) | TIC 35089109 | 6.209 | 2.96 | K2 | 2027-01-01 |
 | [EPIC 201115061](https://github.com/dexes-org/skydex/blob/main/findings/epic-201115061-7d.md) | TIC 152822013 | 7.437 | 2.74 | K2 | 2027-01-01 |
 | [TIC 468697251](https://github.com/dexes-org/skydex/blob/main/findings/tic-468697251-9d.md) |  | 9.25598 | 2.05 | TESS | 2026-12-31 |
