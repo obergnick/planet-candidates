@@ -2,7 +2,7 @@
 
 All planet candidates that we have posted so far, in one table, so that others can check quickly whether a star or a signal is already here.
 
-**62 candidates** around 57 stars. Last update: 2 January 2027.
+**63 candidates** around 58 stars. Last update: 2 January 2027.
 
 **These are candidates, not confirmed planets.** Each has its own page on [SkyDex](https://github.com/dexes-org/skydex) with the light curves, the tests and the main doubts. If the table and a page differ, the page is right.
 
@@ -16,6 +16,7 @@ All planet candidates that we have posted so far, in one table, so that others c
 
 | Name and page | Other numbers | Period (days) | Size (Earth radii) | Data | Posted |
 |---|---|---|---|---|---|
+| [EPIC 212832736](https://github.com/dexes-org/skydex/blob/main/findings/epic-212832736-15d.md) | TIC 295697928 | 15.575 | 2.47 | K2 | 2027-01-02 |
 | [TIC 364393119](https://github.com/dexes-org/skydex/blob/main/findings/tic-364393119-30d.md) |  | 29.95466 | 2.31 | TESS | 2027-01-01 |
 | [TIC 235271735](https://github.com/dexes-org/skydex/blob/main/findings/tic-235271735-two-transits.md) |  | 42.786 * | 4.30 | TESS | 2027-01-01 |
 | [TIC 162494262](https://github.com/dexes-org/skydex/blob/main/findings/tic-162494262-23d.md) |  | 22.91796 | 4.1 | TESS | 2027-01-01 |
